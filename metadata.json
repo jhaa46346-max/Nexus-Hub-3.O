@@ -1,0 +1,6 @@
+{
+  "name": "Nexus Hub",
+  "description": "An AI-powered Intelligent Digital Workspace connecting Study, Coding, Career, Notes, and Tasks into one centralized, beautifully designed experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
